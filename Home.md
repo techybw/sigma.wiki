@@ -23,7 +23,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * [Suggerimenti su come unirsi o creare una fazione.](https://github.com/techybw/sigma/wiki/Suggerimenti-su-come-unirsi-o-creare-una-fazione)
 
 ## 5. Mappa e Luoghi di Interesse
-* Mappa interattiva del server con descrizioni dei luoghi di interesse e delle attività.
+* [Mappa interattiva del server con descrizioni dei luoghi di interesse e delle attività.](https://github.com/techybw/sigma/wiki/Mappa-interattiva-del-server-con-descrizioni-dei-luoghi-di-interesse-e-delle-attività)
 
 ## 6. Economia e Lavori
 * Spiegazione del sistema economico, lavori disponibili e attività commerciali.
