@@ -36,9 +36,10 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * Database e management.
 * Risorse personalizzate, modifiche e script unici sviluppati per Sigma.
 
-## 8. Supporto Tecnico
-* Risoluzione dei Problemi comuni.
-* Contattare il Supporto Tecnico per problemi più complessi.
+## 8. Business
+* Gli sviluppi futuri di Sigma.
+* Perché è un asset scalabile.
+* Potenzialità di un ambiente controllato come Sigma.
 
 ## 10. Contatti
 * Informazioni di contatto per lo staff del server e i canali di comunicazione ufficiali.
