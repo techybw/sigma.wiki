@@ -1,1 +1,43 @@
 ![](https://cdn.discordapp.com/attachments/886635144889376808/1070089053267038358/Senza_nome.jpg)
+
+# Wiki di GTA RP Server "Sigma"
+Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una risorsa completa che fornisce dettagli su tutte le aspettative, le risorse personalizzate e le informazioni importanti relative al nostro server RP. È una risorsa in continua evoluzione e aggiornamento, quindi assicurati di tornare spesso per le ultime informazioni.
+
+# Capitoli Principali
+1## . Introduzione
+* Panoramica del server GTA RP "Sigma".
+* Requisiti minimi per giocare.
+
+## 2. Guida per i Nuovi Giocatori
+* Il processo di allowlist
+* Creazione del Backstory.
+* Connessione al Server Sigma.
+* Creazione del Personaggio.
+* Regole del Server.
+
+## 3. Regole del Server
+* Regole del server, inclusi comportamenti vietati e conseguenze per la violazione delle regole.
+
+## 4. Personaggi e Fazioni
+* Descrizione delle fazioni e organizzazioni presenti su Sigma.
+* Suggerimenti su come unirsi o creare una fazione.
+
+## 5. Mappa e Luoghi di Interesse
+* Mappa interattiva del server con descrizioni dei luoghi di interesse e delle attività.
+
+## 6. Economia e Lavori
+* Spiegazione del sistema economico, lavori disponibili e attività commerciali.
+* Acquisto di proprietà.
+
+## 7. Modifiche e Personalizzazioni
+* Risorse personalizzate, modifiche e script unici sviluppati per Sigma.
+
+## 8. Supporto Tecnico
+* Risoluzione dei Problemi comuni.
+* Contattare il Supporto Tecnico per problemi più complessi.
+
+## 9. Contribuire alla Comunità
+* Informazioni su come contribuire allo sviluppo del server Sigma o alla sua documentazione.
+
+## 11. Contatti
+* Informazioni di contatto per lo staff del server e i canali di comunicazione ufficiali.
