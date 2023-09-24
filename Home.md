@@ -26,7 +26,7 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 * [Mappa interattiva del server con descrizioni dei luoghi di interesse e delle attività.](https://github.com/techybw/sigma/wiki/Mappa-interattiva-e-luoghi-di-interesse)
 
 ## 6. Economia e Lavori
-* [Spiegazione del sistema economico, lavori disponibili e attività commerciali.](https://github.com/techybw/sigma/wiki/Economico,-lavori-disponibili-e-attività)
+* [Spiegazione del sistema economico, lavori disponibili e attività commerciali.](https://github.com/techybw/sigma/wiki/Economia,-lavori-disponibili-e-attività)
 * [Acquisto di proprietà.](https://github.com/techybw/sigma/wiki/Acquisto-di-proprietà)
 
 ## 7. Backend
