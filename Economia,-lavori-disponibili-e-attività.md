@@ -1,3 +1,4 @@
+## Introduzione
 Nei server di GTA RP, l'economia è solitamente simulata in modo realistico per aggiungere un elemento di gioco di ruolo al mondo di Grand Theft Auto. Ecco alcuni aspetti tipici del sistema economico all'interno di Sigma:
 
 ## Valuta virtuale
