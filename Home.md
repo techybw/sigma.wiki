@@ -5,7 +5,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 
 # Capitoli Principali
 ## 1. Introduzione
-* [Cos'è Sigma.](https://github.com/techybw/sigma/wiki#cos%C3%A8-sigma)
+* [Cos'è Sigma.](https://github.com/techybw/sigma/wiki/Cos'%C3%A8-Sigma)
 * Panoramica del server.
 * Requisiti minimi per accedere.
 
