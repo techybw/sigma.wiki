@@ -19,7 +19,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * [Regole del server, inclusi comportamenti vietati e conseguenze per la violazione delle regole.](https://github.com/techybw/sigma/wiki/Regole-del-server,-inclusi-comportamenti-vietati-e-conseguenze-per-la-violazione-delle-regole)
 
 ## 4. Personaggi e Fazioni
-* Descrizione delle fazioni e organizzazioni presenti su Sigma.
+* [Descrizione delle fazioni e organizzazioni presenti su Sigma.](https://github.com/techybw/sigma/wiki/Descrizione-delle-fazioni-e-organizzazioni-presenti-su-Sigma)
 * Suggerimenti su come unirsi o creare una fazione.
 
 ## 5. Mappa e Luoghi di Interesse
