@@ -14,7 +14,6 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * Creazione del Background.
 * Connessione al Server Sigma.
 * Creazione del Personaggio.
-* Regole del Server.
 
 ## 3. Regole del Server
 * Regole del server, inclusi comportamenti vietati e conseguenze per la violazione delle regole.
