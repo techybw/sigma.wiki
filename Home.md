@@ -4,7 +4,7 @@
 Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una risorsa completa che fornisce dettagli su tutte le aspettative, le risorse personalizzate e le informazioni importanti relative al nostro server RP. È una risorsa in continua evoluzione e aggiornamento, quindi assicurati di tornare spesso per le ultime informazioni.
 
 # Capitoli Principali
-1## . Introduzione
+## 1. Introduzione
 * Panoramica del server GTA RP "Sigma".
 * Requisiti minimi per giocare.
 
