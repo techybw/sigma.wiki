@@ -30,7 +30,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * Acquisto di proprietà.
 
 ## 7. Backend
-* Tecnologie utilizzate.
+* [Tecnologie utilizzate.](https://github.com/techybw/sigma/wiki/Tecnologie-utilizzate)
 * [Infrastruttura di rete e Datacenter.](https://github.com/techybw/sigma/wiki/Infrastruttura-di-rete-e-Datacenter)
 * [Il nostro Firewall Anti-DDoS impenetrabile.](https://github.com/techybw/sigma/wiki/Il-nostro-Firewall-Anti%E2%80%90DDoS)
 * [Database e management.](https://github.com/techybw/sigma/wiki/Database-e-management.)
