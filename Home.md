@@ -11,7 +11,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 
 ## 2. Guida per i Nuovi Giocatori
 * [Il processo di Allowlist.](https://github.com/techybw/sigma/wiki/Il-processo-di-Allowlist)
-* Creazione del Background.
+* [Creazione del Background.](https://github.com/techybw/sigma/wiki/Creazione-del-Background)
 * Connessione al Server Sigma.
 * Creazione del Personaggio.
 
