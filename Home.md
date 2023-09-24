@@ -43,4 +43,4 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * Potenzialità di un ambiente controllato come Sigma.
 
 ## 9. Contatti
-* Informazioni di contatto per lo staff del server e i canali di comunicazione ufficiali.
+* [Informazioni di contatto per lo staff del server e i canali di comunicazione ufficiali.](https://github.com/techybw/sigma/wiki/Informazioni-di-contatto)
