@@ -26,7 +26,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * [Mappa interattiva del server con descrizioni dei luoghi di interesse e delle attività.](https://github.com/techybw/sigma/wiki/Mappa-interattiva-del-server-con-descrizioni-dei-luoghi-di-interesse-e-delle-attività)
 
 ## 6. Economia e Lavori
-* Spiegazione del sistema economico, lavori disponibili e attività commerciali.
+* [Spiegazione del sistema economico, lavori disponibili e attività commerciali.](https://github.com/techybw/sigma/wiki/Economico,-lavori-disponibili-e-attività)
 * Acquisto di proprietà.
 
 ## 7. Backend
