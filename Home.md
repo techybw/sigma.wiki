@@ -13,7 +13,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * [Il processo di Allowlist.](https://github.com/techybw/sigma/wiki/Il-processo-di-Allowlist)
 * [Creazione del Background.](https://github.com/techybw/sigma/wiki/Creazione-del-Background)
 * [Connessione al Server Sigma.](https://github.com/techybw/sigma/wiki/Connessione-al-Server-Sigma)
-* Creazione del Personaggio.
+* [Creazione del Personaggio.](https://github.com/techybw/sigma/wiki/Creazione-del-Personaggio)
 
 ## 3. Regole del Server
 * Regole del server, inclusi comportamenti vietati e conseguenze per la violazione delle regole.
