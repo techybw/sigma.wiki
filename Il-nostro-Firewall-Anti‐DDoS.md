@@ -4,7 +4,7 @@ Per proteggerci da attacchi DDoS (Distributed Denial of Service) ci siamo affida
 
 Questo è il server destinato a gestire il traffico del gioco e ad avere una protezione DDoS. Abbiamo acquistato un servizio di mitigazione DDoS dal provider OVHCloud, che è composto da oltre 17 Tbps di capacità per filtraggio degli attacchi globali, rilevazione permanente degli attacchi e mitigazione rapida del traffico malevolo. Qualsiasi utente proverà a connettersi a Sigma, passerà prima per questo firewall. In questo modo abbiamo anche anonimato garantito per l'IP del server di gioco, che non verrà rivelato agli utenti e di conseguenza non sarà mai attaccabile.
 
-## Server principale di gioco (Server B)
+## Server principale (Server B)
 
 Abbiamo configurato il server B per accettare il traffico dal tunnel GRE proveniente dal server A. La chiave di questa configurazione è l'uso del tunnel GRE per instradare il traffico attraverso il server A, che dispone di una protezione DDoS. In questo modo, il server B, che non ha una protezione dedicata, è nascosto al traffico in ingresso diretto ed è più difficile da individuare per gli attaccanti.
 
