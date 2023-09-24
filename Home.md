@@ -34,6 +34,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * Infrastruttura di rete e Datacenter.
 * Il nostro Firewall Anti-DDoS impenetrabile.
 * Database e management.
+* Sito web.
 * Risorse personalizzate, modifiche e script unici sviluppati per Sigma.
 
 ## 8. Business
@@ -41,5 +42,5 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 * Perché è un asset scalabile.
 * Potenzialità di un ambiente controllato come Sigma.
 
-## 10. Contatti
+## 9. Contatti
 * Informazioni di contatto per lo staff del server e i canali di comunicazione ufficiali.
