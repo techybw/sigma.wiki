@@ -27,7 +27,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 
 ## 6. Economia e Lavori
 * [Spiegazione del sistema economico, lavori disponibili e attività commerciali.](https://github.com/techybw/sigma/wiki/Economico,-lavori-disponibili-e-attività)
-* Acquisto di proprietà.
+* [Acquisto di proprietà.](https://github.com/techybw/sigma/wiki/Acquisto-di-proprietà)
 
 ## 7. Backend
 * [Tecnologie utilizzate.](https://github.com/techybw/sigma/wiki/Tecnologie-utilizzate)
