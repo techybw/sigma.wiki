@@ -1,7 +1,7 @@
 ![](https://cdn.discordapp.com/attachments/886635144889376808/1070089053267038358/Senza_nome.jpg)
 
-# Wiki di GTA RP Server "Sigma"
-Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una risorsa completa che fornisce dettagli su tutte le aspettative, le risorse personalizzate e le informazioni importanti relative al progetto. È una risorsa in continua evoluzione e aggiornamento, quindi assicurati di tornare spesso per le ultime informazioni.
+# Sigma Wiki
+Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa completa che fornisce dettagli su tutte le aspettative, le risorse personalizzate e le informazioni importanti relative al progetto. È una risorsa in continua evoluzione e aggiornamento, quindi assicurati di tornare spesso per le ultime informazioni.
 
 # Capitoli Principali
 ## 1. Introduzione
