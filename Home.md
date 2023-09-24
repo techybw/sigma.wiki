@@ -44,6 +44,3 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 
 ## 9. Contatti
 * Informazioni di contatto per lo staff del server e i canali di comunicazione ufficiali.
-
-
-# Cos'è Sigma
