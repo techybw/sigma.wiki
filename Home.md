@@ -39,7 +39,7 @@ Benvenuti nella Wiki ufficiale del server GTA RP "Sigma". Questa Wiki è una ris
 
 ## 8. Business
 * Gli sviluppi futuri di Sigma.
-* Perché è un asset scalabile.
+* [Perché è un asset scalabile.](https://github.com/techybw/sigma/wiki/Perch%C3%A9-%C3%A8-un-asset-scalabile.)
 * [Potenzialità di un ambiente controllato come Sigma.](https://github.com/techybw/sigma/wiki/Potenzialit%C3%A0-di-un-ambiente-controllato)
 
 ## 9. Contatti
