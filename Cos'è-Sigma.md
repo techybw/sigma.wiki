@@ -1,5 +1,4 @@
-# Cos'è Sigma
-Sigma 
+Sigma è
 Un server di GTA RP chiamato "Sigma" è una comunità di gioco che offre un'esperienza di roleplay (interpretazione dei ruoli) all'interno del mondo virtuale di Grand Theft Auto V. Questi server sono spesso gestiti da appassionati di GTA che hanno creato un ambiente personalizzato e dedicato per il roleplay.
 
 Sigma, in questo contesto, è il nome specifico di uno di questi server, e ogni server di GTA RP può avere le sue regole, ambientazioni e storie uniche. I giocatori su Sigma partecipano a sessioni di gioco in cui impersonano personaggi, sviluppano storie, e agiscono come se fossero parte di un mondo virtuale in cui possono essere poliziotti, criminali, imprenditori o qualsiasi altra cosa desiderino. Questo tipo di gioco offre una vasta gamma di opportunità creative e interattive, consentendo ai partecipanti di creare narrazioni coinvolgenti e immergervisi in un'esperienza di gioco realistica all'interno di GTA V.
