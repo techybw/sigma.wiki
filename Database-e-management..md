@@ -1,4 +1,4 @@
-Con più di 50 tabelle, il database di Sigma gestisce tutto quel che accade all'interno del gioco. Di seguito la lista delle tabelle e della struttura delle stesse.
+Con più di 50 tabelle, il database di Sigma gestisce tutto quel che accade all'interno del gioco. Tutte le query vengono gestite i modo async dal framework ESX, o dagli script in modo indipendente. Di seguito la lista delle tabelle:
 
 * addon_account
 * addon_account_data
