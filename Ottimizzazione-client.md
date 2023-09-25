@@ -38,30 +38,31 @@ end)```
 
 ### Codice ottimizzato (4ms)
 
-`local isDead = false`
-`local inVehicle = false`
+local isDead = false
+local inVehicle = false
 
-`Citizen.CreateThread(function()`
-    `while(true) do`
-        `if isDead then`
-            `ShowHudComponentThisFrame(9) -- street name`
-        `end`
+Citizen.CreateThread(function()
+    while(true) do
+        if isDead then
+            ShowHudComponentThisFrame(9) -- street name
+        end
 
-        `if inVehicle then`
-            `ShowHudComponentThisFrame(6) --vehicle name`
-        `end`
+        if inVehicle then
+            ShowHudComponentThisFrame(6) --vehicle name
+        end
         
-        `Citizen.Wait(0)`
-    `end`
-`end)`
+        Citizen.Wait(0)
+    end
+end)
 
-`Citizen.CreateThread(function()`
-    `while(true) do`
-        `isDead = IsPedDeadOrDying(PlayerPedId())`
-        `inVehicle = IsPedInAnyVehicle(PlayerPedId(), true)`
-        `Citizen.Wait(500)`
-    `end`
-`end)`
+Citizen.CreateThread(function()
+    while(true) do
+        isDead = IsPedDeadOrDying(PlayerPedId())
+        inVehicle = IsPedInAnyVehicle(PlayerPedId(), true)
+        Citizen.Wait(500)
+    end
+end)
+```
 
 ## Risultati
 Ottimizzando i file lua in tutti gli script, abbiamo ottenuto un server con latenze bassissime e carico CPU quasi inesistente. Oltre a una personalizzazione alto codice, tutti i props come autoveicoli, mappe e oggetti sono stati modificati ed alleggeriti.
