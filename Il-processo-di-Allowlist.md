@@ -1,1 +1,1 @@
-ads
+Per accedere al server, bisogna passare per il server Discord, nel quale un bot apposito farà delle domande e se si risponde bene, si potrà accedere al server, se si fallisce bisogna prenotare un colloquio con uno staffer incaricato di far entrare le persone idonee alla Allowlist
