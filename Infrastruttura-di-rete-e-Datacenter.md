@@ -10,6 +10,7 @@ Caratteristiche:
 * 1 TB di traffico/mese
 * OS: Ubuntu Server 22.04
 * Datacenter SBG-2 (Strasbourg, France)
+* Protezione DDoS: 17 Tbps di capacità per filtraggio degli attacchi globali, rilevazione permanente degli attacchi e mitigazione rapida del traffico malevolo
 
 ## Server-02 (GAME, Server Dedicato Principale)
 Caratteristiche:
@@ -19,3 +20,4 @@ Caratteristiche:
 * NIC 1 Gbit - Intel I210
 * OS: Ubuntu Server 22.04
 * Datacenter: FSN1-DC11 (Park Falkenstein, Germany)
+* Protezione DDoS: Nessuna
