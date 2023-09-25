@@ -68,6 +68,6 @@ end)
 ```
 
 ## Risultati
-Ottimizzando i file lua in tutti gli script, abbiamo ottenuto un server con latenze bassissime e carico CPU quasi inesistente. Oltre a una personalizzazione alto codice, tutti i props come autoveicoli, mappe e oggetti sono stati modificati ed alleggeriti.
+Ottimizzando i file lua in tutti gli script, abbiamo ottenuto un server con latenze bassissime e carico CPU quasi inesistente. Oltre a una personalizzazione lato codice, tutti i props come autoveicoli, mappe e oggetti sono stati modificati ed alleggeriti.
 
 ![](https://i.imgur.com/1Ka6o5U.png)
