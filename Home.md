@@ -3,6 +3,8 @@
 # Sigma Wiki
 Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa completa che fornisce dettagli su tutte le aspettative, le risorse personalizzate e le informazioni importanti relative al progetto. È una risorsa in continua evoluzione e aggiornamento, quindi assicurati di tornare spesso per le ultime informazioni.
 
+[E' disponibile anche un PDF che spiega in maniera più breve e semplificata il progetto Sigma, visibile premendo qui.](https://docs.google.com/presentation/d/11L7vuHyFtucklnTkIWgVGu0pwmqWBjiZqfRiIuhRYuU/edit?usp=sharing)
+
 # Capitoli Principali
 ## 1. Introduzione
 * [Cos'è Sigma.](https://github.com/techybw/sigma/wiki/Cos'%C3%A8-Sigma)
