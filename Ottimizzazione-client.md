@@ -23,7 +23,8 @@ Un server ben ottimizzato è più attraente per i giocatori e più facile da ges
 
 ### Codice di partenza (119 ms)
 
-```Citizen.CreateThread(function()
+```
+Citizen.CreateThread(function()
     while(true) do
         if IsPedDeadOrDying(PlayerPedId()) then
             ShowHudComponentThisFrame(9) -- street name
@@ -39,7 +40,7 @@ end)
 
 ### Codice ottimizzato (4ms)
 
-```local isDead = false
+local isDead = false
 local inVehicle = false
 
 Citizen.CreateThread(function()
@@ -63,7 +64,6 @@ Citizen.CreateThread(function()
         Citizen.Wait(500)
     end
 end)
-```
 
 ## Risultati
 Ottimizzando i file lua in tutti gli script, abbiamo ottenuto un server con latenze bassissime e carico CPU quasi inesistente. Oltre a una personalizzazione alto codice, tutti i props come autoveicoli, mappe e oggetti sono stati modificati ed alleggeriti.
