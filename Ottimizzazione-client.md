@@ -27,11 +27,11 @@ Un server ben ottimizzato è più attraente per i giocatori e più facile da ges
 Citizen.CreateThread(function()
     while(true) do
         if IsPedDeadOrDying(PlayerPedId()) then
-            ShowHudComponentThisFrame(9) -- street name
+            ShowHudComponentThisFrame(9) 
         end
 
         if IsPedInAnyVehicle(PlayerPedId(), true) then
-            ShowHudComponentThisFrame(6) --vehicle name
+            ShowHudComponentThisFrame(6) 
         end
       Citizen.Wait(0)
     end
@@ -47,11 +47,11 @@ local inVehicle = false
 Citizen.CreateThread(function()
     while(true) do
         if isDead then
-            ShowHudComponentThisFrame(9) -- street name
+            ShowHudComponentThisFrame(9) 
         end
 
         if inVehicle then
-            ShowHudComponentThisFrame(6) --vehicle name
+            ShowHudComponentThisFrame(6) 
         end
         
         Citizen.Wait(0)
