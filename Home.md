@@ -36,7 +36,7 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 * [Il nostro Firewall Anti-DDoS impenetrabile.](https://github.com/techybw/sigma/wiki/Il-nostro-Firewall-Anti%E2%80%90DDoS)
 * [Database e management.](https://github.com/techybw/sigma/wiki/Database-e-management.)
 * [Risorse personalizzate, modifiche e script unici sviluppati per Sigma.](https://github.com/techybw/sigma/wiki/Risorse-personalizzate,-modifiche-e-script)
-* [Ottimizzazione client](https://github.com/techybw/sigma/wiki/Ottimizzazione-client)
+* [Ottimizzazione client.](https://github.com/techybw/sigma/wiki/Ottimizzazione-client)
 * [Sito web.](https://github.com/techybw/sigma/wiki/Sito-web)
 
 ## 8. Business
