@@ -81,7 +81,7 @@ Con più di 50 tabelle, il database di Sigma gestisce tutto quel che accade all'
 * vehicle_categories
 * vehicle_sold
 
-Database Bot Whitelist (SQLite)
+## Database Bot Whitelist (SQLite)
 * Questions
 * Users
 * Whitelist
