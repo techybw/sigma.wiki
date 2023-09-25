@@ -69,6 +69,7 @@ Con più di 50 tabelle, il database di Sigma gestisce tutto quel che accade all'
 * racing_tracks
 * rented_vehicles
 * shops
+* sigma_dswl
 * society_moneywash
 * trunk_inventory
 * users
@@ -80,7 +81,6 @@ Con più di 50 tabelle, il database di Sigma gestisce tutto quel che accade all'
 * vehicles
 * vehicle_categories
 * vehicle_sold
-* sigma_dsinfo
 
 ## Database Bot Discord Whitelist (SQLite)
 * Questions
