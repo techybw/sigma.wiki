@@ -24,7 +24,7 @@ Un server ben ottimizzato è più attraente per i giocatori e più facile da ges
 ### Codice di partenza (119 ms)
 
 ```Citizen.CreateThread(function()
-    `while(true) do
+    while(true) do
         if IsPedDeadOrDying(PlayerPedId()) then
             ShowHudComponentThisFrame(9) -- street name
         end
@@ -34,11 +34,12 @@ Un server ben ottimizzato è più attraente per i giocatori e più facile da ges
         end
       Citizen.Wait(0)
     end
-end)```
+end)
+```
 
 ### Codice ottimizzato (4ms)
 
-local isDead = false
+```local isDead = false
 local inVehicle = false
 
 Citizen.CreateThread(function()
