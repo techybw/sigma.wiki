@@ -16,3 +16,5 @@ SaltyChat offre anche un sistema di prossimità vocale, che significa che la tua
 In Sigma, tramite uno script proprietario, abbiamo abilitato SaltyChat per supportare anche l'uso di radio e frequenze per la comunicazione. Ciò significa che i giocatori possono sintonizzarsi su una specifica frequenza radio per comunicare con altri giocatori che utilizzano la stessa frequenza. Questo è particolarmente utile per le forze dell'ordine, che possono comunicare tra loro tramite radio durante le operazioni di polizia.
 
 Quando i giocatori usano SaltyChat, possono parlare con gli altri giocatori premendo il tasto designato per attivare il microfono e rilasciandolo per disattivarlo. La loro voce sarà quindi trasmessa agli altri giocatori che si trovano nello stesso canale o nella stessa frequenza radio, consentendo una comunicazione fluida e immediata tra i giocatori.
+
+![](https://github.com/v10networkscom/saltychat-docs/raw/master/media/concept-radio-modes.jpg)
