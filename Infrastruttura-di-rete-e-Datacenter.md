@@ -1,7 +1,7 @@
 Essendo il progetto Sigma relativamente pesante e dovendo sostenere una grande playerbase, durante la sua apertura ci siamo affidati ai seguenti servizi di hosting ed eravamo in possesso del seguente hardware. 
 
 ## Hosting provider
-* OVHCloud: https://www.ovhcloud.com/it/
+* OVHCloud: https://www.ovhcloud.com/
 * Hetzner: https://www.hetzner.com/
 
 ## Server-01 (GRE Tunnel, VPS)
