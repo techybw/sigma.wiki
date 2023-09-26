@@ -15,7 +15,7 @@ Caratteristiche:
 ## Server-02 (GAME, Server Dedicato Principale)
 Caratteristiche:
 * Intel Xeon E5-1650V3 (6C/12T)
-* 256 GB RAM 32768 MB DDR4 ECC
+* 256 GB RAM (8x32) DDR4 ECC
 * 2x SSD SATA 960 GB Datacenter
 * NIC 1 Gbit - Intel I210
 * OS: Ubuntu Server 22.04
