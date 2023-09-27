@@ -5,8 +5,7 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 
 [E' disponibile anche un PDF che spiega in maniera più breve e semplificata il progetto Sigma, visibile premendo qui.](https://docs.google.com/presentation/d/11L7vuHyFtucklnTkIWgVGu0pwmqWBjiZqfRiIuhRYuU/edit?usp=sharing)
 
-[<img src="https://img.youtube.com/vi/-qDkSO91fvY/hqdefault.jpg" width="600" height="600"
-/>](https://www.youtube.com/embed/-qDkSO91fvY)
+[Guarda il trailer ufficiale della Season II di Sigma su YouTube](https://www.youtube.com/embed/-qDkSO91fvY)
 
 # Capitoli Principali
 ## 1. Introduzione
