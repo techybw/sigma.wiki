@@ -26,4 +26,4 @@ La parte nord della città è la meno frequentata, che si sfrutta per occasioni 
 ![](https://i.imgur.com/UtQkapS.png)
 ![](https://i.imgur.com/aMdZ53y.png)
 
-Tramite il giocatore può orientarsi e capire dove e quali sono i luoghi di interesse segnati sulla mappa.
+Tramite la legenda il giocatore può orientarsi e capire dove e quali sono i luoghi di interesse segnati sulla mappa.
