@@ -37,3 +37,11 @@ Per utilizzare e girare con la macchina all'interno di Sigma bisogna essere in p
 ![](https://i.imgur.com/Lvtgy9Z.png)
 
 Ogni giocatore possiede un inventario personale, in cui potrà tenere, seguendo il regolamento, tutto ciò che desidera e vuole portare con se.
+
+
+# Lavori
+
+### Meccanico
+![](https://i.imgur.com/Rp9F0pN.png)
+
+Uno dei tanti lavori presenti su Sigma è il meccanico. Il meccanico potrà modificare il veicolo del giocatore sia a livello di performance che di estetica, e potrà anche ripararlo quando necessario.
