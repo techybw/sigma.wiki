@@ -9,7 +9,6 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 ## 1. Introduzione
 * [Cos'è Sigma.](https://github.com/techybw/sigma/wiki/Cos'%C3%A8-Sigma)
 * [Panoramica del server.](https://github.com/techybw/sigma/wiki/Panoramica-del-server)
-* [Requisiti minimi per accedere.](https://github.com/techybw/sigma/wiki/Requisiti-minimi-per-accedere)
 * [La comunicazione in gioco.](https://github.com/techybw/sigma/wiki/La-comunicazione-in-gioco)
 
 ## 2. Guida per i Nuovi Giocatori
