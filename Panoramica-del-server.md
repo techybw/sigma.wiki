@@ -10,7 +10,7 @@ Di seguito sono presenti alcune delle nostre implementazioni.
 Ogni giocatore si reca qui per acquistare il proprio smartphone e scheda sim.
 
 ### Negozi di vestiti
-![](https://i.imgur.com/ZXIwwBR.png)
+![](https://i.imgur.com/frcduDC.png)
 
 Il giocatore viene qui per comprare nuovi vestiti o cambiare outfit.
 
