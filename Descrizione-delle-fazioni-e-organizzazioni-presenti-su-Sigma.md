@@ -1,19 +1,31 @@
-Regole di base del server: Le fazioni di solito devono rispettare le regole di base del server, che possono riguardare comportamenti non appropriati, trolling, uso di cheat, ecc.
+Le seguenti regole si applicano alle fazioni su Sigma. Si prega di rispettarle per garantire un'esperienza di gioco positiva per tutti.
 
-Reclutamento: Le fazioni possono avere regole riguardo al reclutamento di nuovi membri. Queste regole possono includere requisiti minimi di gioco, un processo di selezione o interviste.
+## 1. Regole di base del server
+- Rispetta le regole di base del server, che includono vietare comportamenti non appropriati, trolling, uso di cheat, ecc.
 
-Gerarchia interna: Molte fazioni hanno una gerarchia interna, con leader, ufficiali, membri regolari, ecc. Le regole definiranno i ruoli di ciascuna posizione e i poteri associati.
+## 2. Reclutamento
+- Rispetta le regole di reclutamento delle fazioni, che possono includere requisiti minimi di gioco e un processo di selezione.
 
-Uniformi e identificativi: Alcune fazioni richiedono l'uso di uniformi o identificativi specifici per i membri durante il gioco per identificare facilmente la fazione.
+## 3. Gerarchia interna
+- Ogni fazione deve avere una gerarchia interna definita con leader, ufficiali, membri regolari, ecc. I ruoli e i poteri devono essere chiaramente stabiliti.
 
-Ruoli e responsabilità: Le regole possono specificare i ruoli e le responsabilità dei membri della fazione, come ad esempio compiti specifici o limiti di autorità.
+## 4. Uniformi e identificativi
+- L'uso di uniformi o identificativi specifici per i membri della fazione durante il gioco è obbligatorio per identificare facilmente la fazione.
 
-Attività della fazione: Possono essere stabilite attività o missioni specifiche che la fazione deve svolgere durante il gioco.
+## 5. Ruoli e responsabilità
+- Le regole devono definire chiaramente i ruoli e le responsabilità dei membri della fazione, inclusi compiti specifici e limiti di autorità.
 
-Comportamento in-game: Le regole possono dettagliare il comportamento che ci si aspetta dai membri durante il gioco, come il rispetto per gli altri giocatori o il comportamento da evitare.
+## 6. Attività della fazione
+- Stabilisci attività o missioni specifiche che la fazione deve svolgere durante il gioco.
 
-Comunicazione: Le fazioni possono avere regole sulla comunicazione interna ed esterna, come l'uso di chat vocale o testuale.
+## 7. Comportamento in-game
+- I membri della fazione devono comportarsi in modo rispettoso verso gli altri giocatori. Evita comportamenti inappropriati o disturbanti.
 
-Conseguenze per le violazioni delle regole: Le regole di solito includono le conseguenze per le violazioni, che possono variare da avvertimenti a sospensioni o espulsioni dalla fazione o dal server.
+## 8. Comunicazione
+- Le regole devono specificare l'uso della comunicazione, inclusi chat vocali o testuali, sia internamente che esternamente.
 
-Regole specifiche della fazione: Alcune fazioni possono avere regole personalizzate specifiche, a seconda del loro background e del ruolo che svolgono nel server di gioco.
+## 9. Conseguenze per le violazioni delle regole
+- Indica chiaramente le conseguenze per le violazioni delle regole, che possono variare da avvertimenti a sospensioni o espulsioni dalla fazione o dal server.
+
+## 10. Regole specifiche della fazione
+- Le fazioni possono avere regole personalizzate specifiche, a seconda del loro background e del ruolo che svolgono nel server di gioco.
