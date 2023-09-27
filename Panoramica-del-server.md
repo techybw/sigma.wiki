@@ -33,3 +33,7 @@ All'interno di Sigma sono presenti svariati bar e locali completamente modificat
 
 Per utilizzare e girare con la macchina all'interno di Sigma bisogna essere in possesso della patente, che si può prendere tramite esame teorico e pratico.
 
+### Inventario
+![](https://i.imgur.com/Lvtgy9Z.png)
+
+Ogni giocatore possiede un inventario personale, in cui potrà tenere, seguendo il regolamento, tutto ciò che desidera e vuole portare con se.
