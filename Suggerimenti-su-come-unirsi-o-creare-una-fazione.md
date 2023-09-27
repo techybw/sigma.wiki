@@ -1,12 +1,13 @@
-MODULO RICHIESTA FAZIONE
-Se si desidera fondare una Gang, un Clan o una Fazione; compilare il modulo sottostante, successivamente lo @👨‍💻｜Staff di Sigma valuterà la richiesta e deciderà se assegnarvi quanto richiesto
+Modulo di Richiesta per Fondare una Fazione su Sigma
 
-- Gang di strada, Clan o Fazione?:
-- Nome (della società che si vuole fondare):
-- Regolamento interno:
-- Gerarchia (membri + ruoli):
-- Scopo in RP:
-- Background (minimo 1000 caratteri):
+Gang di strada, Clan o Fazione?: (Indicare il tipo di fazione che si desidera fondare, ad esempio "Clan")
 
-PRIMA DI COMPILARE IL MODULO ASSICURATEVI DI AVER PRESO VISIONE DEL REGOLAMENTO ILLEGALE
-(Lo staff valuterà l'assegnazione di quanto richiesto in base al vostro rp e al vostro percorso nel server)
+Nome (della società che si vuole fondare): (Indicare il nome unico e appropriato per la fazione)
+
+Regolamento interno: (Elencare le regole e le normative che i membri della fazione dovranno seguire. Assicurarsi che siano chiare e coerenti.)
+
+Gerarchia (membri + ruoli): (Definire i ruoli all'interno della fazione, inclusi leader, ufficiali, membri regolari, ecc. Specificare anche i doveri e le responsabilità di ciascun ruolo.)
+
+Scopo in RP: (Descrivere brevemente l'obiettivo principale della fazione nel contesto del roleplay sul server. Per esempio, "La nostra fazione si impegna in attività criminali e controlla il traffico di droga nel quartiere X.")
+
+Background (minimo 1000 caratteri): (Fornire una storia dettagliata e coinvolgente della fazione. Spiegare l'origine, la motivazione e la storia della fazione. Assicurarsi di raggiungere almeno 1000 caratteri.)
