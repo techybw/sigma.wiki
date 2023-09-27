@@ -51,3 +51,6 @@ Uno dei tanti lavori presenti su Sigma è il meccanico. Il meccanico potrà modi
 
 Il compito dell'armeria è vendere armi, munizioni e accessori ai cittadini, controllando prima di tutto se il cittadino possiede o no il porto d'armi.
 
+### Polizia e Sceriffato 
+![](https://i.imgur.com/lO0DXty.png)![](https://i.imgur.com/s6Oe2zD.png)
+
