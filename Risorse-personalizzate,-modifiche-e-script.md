@@ -4,7 +4,7 @@ Sigma è stato progettato per offrire un'esperienza utente unica e senza paragon
 
 * Script proprietari: Questi script sono stati sviluppati internamente dal team di sviluppo di Sigma. Sono creati su misura per soddisfare le esigenze del server e possono includere funzionalità personalizzate, missioni, oggetti, personaggi non giocanti (NPC) e molto altro. L'uso di script proprietari consente al server di offrire un'esperienza unica e esclusiva.
 
-* Script acquistati e personalizzati: In alcuni casi, il server potrebbe utilizzare script creati da sviluppatori esterni. Questi script possono essere acquistati o ottenuti da risorse online. Tuttavia, per garantire un'esperienza coerente e di alta qualità, il team di sviluppo di Sigma personalizza questi script in modo da adattarli alle specifiche esigenze del server e per integrarli in modo armonioso con gli script proprietari. Molti questi script sono all'interno di un sistema di logging connesso a Discord tramite webhook, che permette agli amministratori di monitorare in tempo reale ogni azione che avviene all'interno del server.
+* Script acquistati e personalizzati: In alcuni casi, il server potrebbe utilizzare script creati da sviluppatori esterni. Questi script possono essere acquistati o ottenuti da risorse online. Tuttavia, per garantire un'esperienza coerente e di alta qualità, il team di sviluppo di Sigma personalizza questi script in modo da adattarli alle specifiche esigenze del server e per integrarli in modo armonioso con gli script proprietari. 
 
 Questi script coprirono una vasta gamma di funzionalità e caratteristiche all'interno del server, tra cui:
 
@@ -14,6 +14,8 @@ Questi script coprirono una vasta gamma di funzionalità e caratteristiche all'i
 * Sistemi di interazione con il personaggio non giocante (NPC): per arricchire l'esperienza dei giocatori con personaggi non giocanti realistici.
 * Missioni e storyline: per offrire ai giocatori obiettivi e trame narrative da seguire.
 * Sistemi di veicoli: per regolare la proprietà, la modifica e l'utilizzo dei veicoli all'interno del gioco.
+
+Molti script di Sigma sono all'interno di un sistema di logging connesso a Discord tramite webhook, che permette agli amministratori di monitorare in tempo reale ogni azione che avviene all'interno del server. 
 
 In definitiva, l'utilizzo di oltre 100 script personalizzati e adattati a Sigma consente al server di offrire un'esperienza di gioco estremamente ricca e coinvolgente, distinguendosi dagli altri server attraverso un'ampia varietà di funzionalità e dettagli di gioco.
 
