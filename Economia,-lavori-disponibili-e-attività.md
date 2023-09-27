@@ -2,10 +2,6 @@
 
 Nel mondo di Sigma, l'aspetto economico è stato accuratamente simulato per aggiungere un tocco di gioco di ruolo all'ambientazione di Grand Theft Auto. Qui di seguito, esploreremo alcuni degli elementi chiave del sistema economico all'interno di Sigma:
 
-## Valuta Virtuale
-
-All'interno del server di gioco, viene utilizzata una valuta virtuale unica, spesso denominata in modo creativo e diverso rispetto alla valuta standard del gioco (per esempio, "$" potrebbe essere chiamato "denaro sporco" o altro).
-
 ## Guadagnare Denaro
 
 I giocatori hanno l'opportunità di accumulare denaro svolgendo una vasta gamma di attività all'interno del server. Queste attività possono includere lavori tradizionali, missioni avvincenti e persino attività imprenditoriali o criminali.
