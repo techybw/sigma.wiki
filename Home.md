@@ -29,7 +29,6 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 
 ## 6. Economia e Lavori
 * [Spiegazione del sistema economico, lavori disponibili e attività commerciali.](https://github.com/techybw/sigma/wiki/Economia,-lavori-disponibili-e-attività)
-* [Acquisto di proprietà.](https://github.com/techybw/sigma/wiki/Acquisto-di-proprietà)
 
 ## 7. Backend
 * [Tecnologie utilizzate.](https://github.com/techybw/sigma/wiki/Tecnologie-utilizzate)
