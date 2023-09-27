@@ -4,7 +4,7 @@ Sigma è stato progettato per offrire un'esperienza utente unica e senza paragon
 
 * Script proprietari: Questi script sono stati sviluppati internamente dal team di sviluppo di Sigma. Sono creati su misura per soddisfare le esigenze del server e possono includere funzionalità personalizzate, missioni, oggetti, personaggi non giocanti (NPC) e molto altro. L'uso di script proprietari consente al server di offrire un'esperienza unica e esclusiva.
 
-* Script acquistati e personalizzati: In alcuni casi, il server potrebbe utilizzare script creati da sviluppatori esterni. Questi script possono essere acquistati o ottenuti da risorse online. Tuttavia, per garantire un'esperienza coerente e di alta qualità, il team di sviluppo di Sigma personalizza questi script in modo da adattarli alle specifiche esigenze del server e per integrarli in modo armonioso con gli script proprietari.
+* Script acquistati e personalizzati: In alcuni casi, il server potrebbe utilizzare script creati da sviluppatori esterni. Questi script possono essere acquistati o ottenuti da risorse online. Tuttavia, per garantire un'esperienza coerente e di alta qualità, il team di sviluppo di Sigma personalizza questi script in modo da adattarli alle specifiche esigenze del server e per integrarli in modo armonioso con gli script proprietari. Molti questi script sono all'interno di un sistema di logging connesso a Discord tramite webhook, che permette agli amministratori di monitorare in tempo reale ogni azione che avviene all'interno del server.
 
 Questi script coprirono una vasta gamma di funzionalità e caratteristiche all'interno del server, tra cui:
 
