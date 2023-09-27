@@ -1,7 +1,4 @@
 
-
-Cari Cittadino di Sigma  vi ricordo che dopo aver compilato il ⁠modulo-whitelist  potete inviare il vostro background in questa chat apposita; nel caso vi troviate in difficoltà vi lascio riportata qui sotto una scaletta per aiutarvi ad estendere al meglio il vostro Background. Buona Fortuna!
-
   ↘️ SCALETTA BACKGROUND ↙️
 
 
