@@ -7,6 +7,8 @@ I giocatori creano un personaggio unico, scegliendo aspetto, vestiti, nome e bac
 
 Spesso all'interno del server si organizzano eventi o storie narrative per coinvolgere i giocatori. Questi eventi possono includere rapine, inseguimenti in auto, investigazioni o situazioni di emergenza. Consentono ai giocatori di partecipare a sfide o avventure emozionanti all'interno del mondo di gioco. I giocatori possono anche acquistare e possedere asset: come veicoli, appartamenti e ville, vestiti pregiati o armi. Ogni giocatore ha un conto in banca con carta di credito e codice IBAN per scambiare denaro con altri giocatori o pagare nei locali tramite il sistema di fatturazione.
 
+**Attualmente la piattaforma Sigma, che si è consolidata negli anni, è in uso per sviluppare un ambiente virtuale controllato per la sicurezza sul lavoro.**
+
 ## La community
 Abbiamo creato una piccola community a numero chiuso sulla piattaforma Discord, protetta da un colloquio automatico con un bot per poter accedere all'interno del gioco. Il progetto Sigma è stato aperto al pubblico in due Season, da fine 2021 a inizio 2023.
 
