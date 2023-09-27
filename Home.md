@@ -14,7 +14,6 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 ## 2. Guida per i Nuovi Giocatori
 * [Il processo di Allowlist.](https://github.com/techybw/sigma/wiki/Il-processo-di-Allowlist)
 * [Creazione del Background.](https://github.com/techybw/sigma/wiki/Creazione-del-Background)
-* [Connessione al Server Sigma.](https://github.com/techybw/sigma/wiki/Connessione-al-Server-Sigma)
 * [Creazione del Personaggio.](https://github.com/techybw/sigma/wiki/Creazione-del-Personaggio)
 
 ## 3. Regole del Server
