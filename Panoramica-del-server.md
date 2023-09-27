@@ -19,5 +19,8 @@ Il giocatore viene qui per comprare nuovi vestiti o cambiare outfit.
 
 Quando il giocatore ha bisogno di far rifornimento al proprio veicolo, si reca in uno dei tanti benzinai sparsi per la mappa.
 
+### Bar e locali
+![](https://i.imgur.com/N7v83Lu.png)
 
+All'interno di Sigma sono presenti svariati bar e locali completamente modificati, dove il giocatore può andare a comprare cibo e bevande, o a passare del tempo in compagnia.
 
