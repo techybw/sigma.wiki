@@ -21,7 +21,7 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 ## 3. Regole del Server
 * [Regole del server, inclusi comportamenti vietati e conseguenze per la violazione delle regole.](https://github.com/techybw/sigma/wiki/Regole-del-server,-inclusi-comportamenti-vietati-e-conseguenze-per-la-violazione-delle-regole)
 
-## 4. Personaggi e Fazioni
+## 4.Fazioni
 * [Descrizione delle fazioni e organizzazioni presenti su Sigma.](https://github.com/techybw/sigma/wiki/Descrizione-delle-fazioni-e-organizzazioni-presenti-su-Sigma)
 * [Suggerimenti su come unirsi o creare una fazione.](https://github.com/techybw/sigma/wiki/Suggerimenti-su-come-unirsi-o-creare-una-fazione)
 
