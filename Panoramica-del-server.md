@@ -24,3 +24,11 @@ Quando il giocatore ha bisogno di far rifornimento al proprio veicolo, si reca i
 
 All'interno di Sigma sono presenti svariati bar e locali completamente modificati, dove il giocatore può andare a comprare cibo e bevande, o a passare del tempo in compagnia.
 
+
+# Funzionalità
+
+### Scuola guida
+![](https://i.imgur.com/CZGXXPz.png)
+
+Per utilizzare e girare con la macchina all'interno di Sigma bisogna essere in possesso della patente, che si può prendere tramite esame teorico e pratico.
+
