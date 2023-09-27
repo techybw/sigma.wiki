@@ -23,7 +23,6 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 
 ## 4. Fazioni
 * [Descrizione delle fazioni e organizzazioni presenti su Sigma.](https://github.com/techybw/sigma/wiki/Descrizione-delle-fazioni-e-organizzazioni-presenti-su-Sigma)
-* [Suggerimenti su come unirsi o creare una fazione.](https://github.com/techybw/sigma/wiki/Suggerimenti-su-come-unirsi-o-creare-una-fazione)
 
 ## 5. Mappa e Luoghi di Interesse
 * [Mappa interattiva del server con descrizioni dei luoghi di interesse e delle attività.](https://github.com/techybw/sigma/wiki/Mappa-interattiva-e-luoghi-di-interesse)
