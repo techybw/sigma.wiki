@@ -6,5 +6,6 @@ In Sigma sono presenti 3 diversi tipi di fazioni criminali: Cartello, Mafie e Ga
 ![](https://i.imgur.com/Gz6uLLg.png)
 
 Il cartello deve obbligatoriamente essere formato da almeno 4 membri dello staff, in quanto fazione regolatrice del server, che con le proprie azioni può decidere le sorti della città.
+
 Il luogo di ritrovo del cartello e dove svolge i suoi affari è Cayo Perico(isola oltre oceano), in quanto ha una legislatura a parte e isolata dalle forze dell'ordine.
 
