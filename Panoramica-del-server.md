@@ -45,3 +45,9 @@ Ogni giocatore possiede un inventario personale, in cui potrà tenere, seguendo 
 ![](https://i.imgur.com/Rp9F0pN.png)
 
 Uno dei tanti lavori presenti su Sigma è il meccanico. Il meccanico potrà modificare il veicolo del giocatore sia a livello di performance che di estetica, e potrà anche ripararlo quando necessario.
+
+### Armeria
+![](https://i.imgur.com/zfSn3gg.png)
+
+Il compito dell'armeria è vendere armi, munizioni e accessori ai cittadini, controllando prima di tutto se il cittadino possiede o no il porto d'armi.
+
