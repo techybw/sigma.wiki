@@ -54,3 +54,5 @@ Il compito dell'armeria è vendere armi, munizioni e accessori ai cittadini, con
 ### Polizia e Sceriffato 
 ![](https://i.imgur.com/lO0DXty.png)![](https://i.imgur.com/s6Oe2zD.png)
 
+Come nella vita reale, all'interno di Sigma la polizia e gli sceriffi, devono controllare e garantire sicurezza ai cittadini, facendo rispettare la legge ed intervenire dove serve.
+
