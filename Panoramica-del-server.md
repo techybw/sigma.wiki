@@ -2,4 +2,9 @@ All'interno di Sigma si possono trovare decine di strutture, auto e funzioni tot
 
 ## Strutture
 
+Apple Store
 ![](https://i.imgur.com/pu3PjmN.png)
+
+Ogni giocatore si reca qui per acquistare il proprio smartphone e scheda sim.
+
+
