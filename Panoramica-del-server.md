@@ -15,7 +15,7 @@ Ogni giocatore si reca qui per acquistare il proprio smartphone e scheda sim.
 Il giocatore viene qui per comprare nuovi vestiti o cambiare outfit.
 
 ### Benzinaio
-![](blob:https://imgur.com/3604212e-789e-4d93-8357-b3a26ce6fd6c)
+![](https://imgur.com/3604212e-789e-4d93-8357-b3a26ce6fd6c)
 
 Quando il giocatore ha bisogno di far rifornimento al proprio veicolo, si reca in uno dei tanti benzinai sparsi per la mappa.
 
