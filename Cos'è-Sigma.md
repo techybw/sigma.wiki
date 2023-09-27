@@ -1,6 +1,8 @@
 Sigma è un server di gioco di tipo Roleplay basato sul famoso videogioco Grand Theft Auto V della Rockstar Games, grazie al client FiveM di Cfx.re. Con i suoi software sviluppati su misura ,e la sua infrastruttura hardware solida localizzata in Europa, Sigma è diventato uno dei
 server più apprezzati nel panorama Italiano, raccogliendo grandi numeri in tre anni ,e distruggendo la concorrenza per lo sviluppo di nuove funzionalità e fluidità del gameplay.
 
+**Attualmente la piattaforma Sigma, che si è consolidata negli anni, sta venendo usata per scopi alternativi come la sicurezza sul lavoro.**
+
 ## Come si svolge il gioco
 Il roleplay su un server è un'esperienza di gioco in cui i giocatori assumono il ruolo di personaggio all'interno di un mondo virtuale. Funziona in modo simile al gioco di ruolo tradizionale, in cui i partecipanti interpretano un personaggio e agiscono in base alle situazioni che si presentano.
 I giocatori creano un personaggio unico, scegliendo aspetto, vestiti, nome e background. Possono decidere di interpretare un ruolo specifico, come un poliziotto, un criminale, un paramedico, un imprenditore o un civile, e interagiscono tra loro utilizzando la chat vocale. Possono impegnarsi in conversazioni, negoziare affari, formare alleanze o persino entrare in conflitto.
