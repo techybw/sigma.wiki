@@ -11,7 +11,7 @@ Di seguito si potrà vedere la cartina della mappa di Sigma, divisa in parti dat
 Cayo Perico è l'isola situata oltre oceano rispetto all'intera città di Sigma, il suo scopo principale è ospitare il cartello di Sigma per i suoi affari loschi.
 
 ## Parte sud (Centro abitato)
-https://i.imgur.com/6wLawO5.png
+![](https://i.imgur.com/6wLawO5.png)
 
 La parte sud della città, oltre a essere la più popolata è anche la più piena di luoghi di interesse. Qui il giocatore passerà la maggior parte del proprio tempo, tra lavoro, interazioni con altri giocatori o commissioni nei negozi.
 
