@@ -44,4 +44,4 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 * [Potenzialità di un ambiente controllato come Sigma.](https://github.com/techybw/sigma/wiki/Potenzialit%C3%A0-di-un-ambiente-controllato)
 
 ## 9. Contatti
-* [Informazioni di contatto per lo staff del server e i canali di comunicazione ufficiali.](https://github.com/techybw/sigma/wiki/Informazioni-di-contatto)
+* [Informazioni di contatto e i canali di comunicazione ufficiali.](https://github.com/techybw/sigma/wiki/Informazioni-di-contatto)
