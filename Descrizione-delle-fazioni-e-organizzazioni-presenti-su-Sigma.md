@@ -1,6 +1,6 @@
 # Introduzione alle fazioni
 
-In Sigma sono presenti 3 diversi tipi di fazioni criminali: Cartello, Mafie e Gang. In cima a tutti vi è il cartello, che gestisce completa la rete criminale, come smercio di armi alle mafie, che a loro volta possono rivenderle alle gang, compravendita di droga e pulizia di soldi sporchi.
+In Sigma sono presenti 3 diversi tipi di fazioni criminali: Cartello, Mafie e Gang. In cima a tutti vi è il cartello, che gestisce completamente la rete criminale, come smercio di armi alle mafie, che a loro volta possono rivenderle alle gang, compravendita di droga e pulizia di soldi sporchi.
 
 ## Cartello
 ![](https://i.imgur.com/7UW09VU.png)
