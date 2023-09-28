@@ -19,3 +19,4 @@
 **Comunicazione e gestione**
 * Discord
 * TeamSpeak 3
+* SQLite
