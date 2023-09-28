@@ -8,6 +8,7 @@
 * ip_gre
 * curl
 * nano
+* Script bash
 
 
 **Ambiente di gioco**
