@@ -38,7 +38,7 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 * [Ottimizzazione client.](https://github.com/techybw/sigma/wiki/Ottimizzazione-client)
 * [Sito web.](https://github.com/techybw/sigma/wiki/Sito-web)
 
-## 8. Business
+## 8. Extra
 * [Gli sviluppi futuri di Sigma.](https://github.com/techybw/sigma/wiki/Gli-sviluppi-futuri-di-Sigma)
 * [Perché è un asset scalabile.](https://github.com/techybw/sigma/wiki/Perch%C3%A9-%C3%A8-un-asset-scalabile)
 * [Potenzialità di un ambiente controllato come Sigma.](https://github.com/techybw/sigma/wiki/Potenzialit%C3%A0-di-un-ambiente-controllato)
