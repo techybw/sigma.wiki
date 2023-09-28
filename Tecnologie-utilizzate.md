@@ -8,11 +8,13 @@
 * ip_gre
 * curl
 
+
 **Ambiente di gioco**
 * ESX Legacy Core Base
 * Lua
 * MySQL
 * MariaDB
+
 
 **Comunicazione e gestione**
 * Discord
