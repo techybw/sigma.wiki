@@ -1,7 +1,5 @@
-Sigma è stato sviluppato per ospitare sessioni di gioco di ruolo all'interno dell'universo di GTA V. Tuttavia, questo ambiente virtuale può essere sfruttato in molteplici modi al di fuori del semplice divertimento. In questa documentazione, esploreremo alcuni utilizzi alternativi di Sigma, tra cui la sicurezza sul lavoro, la formazione e altre applicazioni.
-
 # Concept di possibili utilizzi alternativi
-
+Sigma è stato sviluppato per ospitare sessioni di gioco di ruolo all'interno dell'universo di GTA V. Tuttavia, questo ambiente virtuale può essere sfruttato in molteplici modi al di fuori del semplice divertimento. In questa documentazione, esploreremo alcuni utilizzi alternativi di Sigma, tra cui la sicurezza sul lavoro, la formazione e altre applicazioni.
 
 # 1. Sicurezza sul lavoro
 ## 1.1 Addestramento per situazioni di emergenza
