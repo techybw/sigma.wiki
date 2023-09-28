@@ -11,7 +11,6 @@
 
 
 **Ambiente di gioco**
-* ESX Legacy Core Base
 * Lua
 * MySQL
 * MariaDB
