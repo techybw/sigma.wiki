@@ -1,5 +1,5 @@
 ## Database del server di gioco (MySQL)
-Con più di 50 tabelle, il database di Sigma gestisce tutto quel che accade all'interno del gioco. Tutte le query vengono gestite in modo async dal framework ESX, o dagli script in modo indipendente. Di seguito la lista delle tabelle:
+Con più di 50 tabelle, il database di Sigma gestisce tutto quel che accade all'interno del gioco. Tutte le query vengono gestite in modo asincrono dal framework ESX, o dagli script in modo indipendente. Di seguito la lista delle tabelle:
 
 * addon_account
 * addon_account_data
