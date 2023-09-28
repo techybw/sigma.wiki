@@ -39,8 +39,8 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 * [Sito web.](https://github.com/techybw/sigma/wiki/Sito-web)
 
 ## 8. Extra
-* [Perché è un asset scalabile.](https://github.com/techybw/sigma/wiki/Perch%C3%A9-%C3%A8-un-asset-scalabile)
-* [Concept e potenzialità di un ambiente controllato come Sigma.](https://github.com/techybw/sigma/wiki/Potenzialit%C3%A0-di-un-ambiente-controllato)
+* [Perché è un possibile asset scalabile.](https://github.com/techybw/sigma/wiki/Perch%C3%A9-%C3%A8-un-asset-scalabile)
+* [Concept e potenzialità di un ambiente controllato come Sigma.](https://github.com/techybw/sigma/wiki/Documentazione-sugli-utilizzi-alternativi-di-Sigma)
 
 ## 9. Contatti
 * [Informazioni di contatto e i canali di comunicazione ufficiali.](https://github.com/techybw/sigma/wiki/Informazioni-di-contatto)
