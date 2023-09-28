@@ -1,5 +1,5 @@
 Sigma è un server di gioco di tipo Roleplay basato sul famoso videogioco Grand Theft Auto V della Rockstar Games, grazie al client FiveM di Cfx.re. Con i suoi software sviluppati su misura ,e la sua infrastruttura hardware solida localizzata in Europa, Sigma è diventato uno dei
-server più apprezzati nel panorama Italiano, raccogliendo grandi numeri in tre anni ,e distruggendo la concorrenza per lo sviluppo di nuove funzionalità e fluidità del gameplay.
+server più apprezzati nel panorama Italiano, raccogliendo grandi numeri in tre anni, e distruggendo la concorrenza per lo sviluppo di nuove funzionalità e fluidità del gameplay. Il progetto è stato aperto al pubblico da fine 2021 ad inizio 2023.
 
 ### **Attualmente la piattaforma Sigma, che si è consolidata negli anni, sta venendo usata per sviluppare ambienti controllati alternativi, per insegnare la sicurezza sul lavoro.**
 
