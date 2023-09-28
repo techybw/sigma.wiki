@@ -1,4 +1,4 @@
-**Email:** contact@sigmarp.it / gammirati1@gmail.com
+**Email:** contact@sigmarp.it / gammirati1@gmail.com - ( Inserire entrambi gli indirizzi! )
 
 **Discord:** https://discord.gg/5PJerwq2fa
 
