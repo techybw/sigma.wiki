@@ -7,6 +7,7 @@
 * htop
 * ip_gre
 * curl
+* nano
 
 
 **Ambiente di gioco**
