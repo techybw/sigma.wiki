@@ -1,7 +1,7 @@
 # Mappa di Sigma
 
 La mappa di Sigma contiene decine di luoghi di interesse diversi, ognuno contrassegnato da un'icona presente nella legenda.
-A differenza del classico Grand Theft Auto V, Sigma porta con se molta innovazione e molti cambiamenti, tanto che la mappa è quasi totalmente modificati, con strutture diverse, aggiunte o eliminate.
+A differenza del classico Grand Theft Auto V, Sigma porta con se molta innovazione e molti cambiamenti, tanto che la mappa è quasi totalmente modificata, con strutture diverse, aggiunte o eliminate.
 
 Di seguito si potrà vedere la cartina della mappa di Sigma, divisa in parti data la sua dimensione.
 
