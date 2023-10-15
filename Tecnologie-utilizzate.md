@@ -11,13 +11,16 @@
 * Script bash
 
 
-**Ambiente di gioco**
+**Ambiente di gioco e web**
 * Lua
 * MySQL
 * MariaDB
+* JavaScript
+* HTML + CSS
 
 
-**Comunicazione e gestione**
+**Comunicazione e gestione community**
 * Discord
 * TeamSpeak 3
+* JavaScript
 * SQLite
