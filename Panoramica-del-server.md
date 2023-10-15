@@ -5,7 +5,7 @@ Di seguito sono presenti solo alcune delle nostre implementazioni.
 
 # Strutture
 
-### Apple Store
+### Negozio di elettronica
 ![](https://i.imgur.com/pu3PjmN.png)
 
 Ogni giocatore si reca qui per acquistare il proprio smartphone e scheda sim.
