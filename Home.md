@@ -7,6 +7,8 @@ Benvenuti nella Wiki ufficiale del progetto Sigma. Questa Wiki è una risorsa co
 
 **VIDEO:** [Guarda il trailer ufficiale della Season II di Sigma su YouTube](https://www.youtube.com/embed/-qDkSO91fvY)
 
+_**Attualmente la piattaforma Sigma, che si è consolidata negli anni, è in uso per sviluppare ambienti controllati alternativi, ad esempio per insegnare la sicurezza sul lavoro.**_
+
 # Capitoli Principali
 ## 1. Introduzione
 * [Cos'è Sigma.](https://github.com/techybw/sigma/wiki/Cos'%C3%A8-Sigma)
